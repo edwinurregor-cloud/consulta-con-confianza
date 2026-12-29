@@ -1,0 +1,25 @@
+# Credenciales y configuraciones privadas
+.env
+.env.*
+!.env.example
+
+# Archivos de respaldo
+*.bak
+*.backup
+*.zip
+
+# Dependencias
+vendor/
+node_modules/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuraciones locales
+.vscode/
+
+# Exportaciones de bases de datos con datos reales
+database/backups/
+backups/

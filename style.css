@@ -1,0 +1,608 @@
+/* ==========================================
+   CONSULTA CON CONFIANZA
+   ESTILOS GENERALES
+========================================== */
+
+/* 1. COLORES PRINCIPALES */
+
+:root {
+    --azul-principal: #102a60;
+    --azul-secundario: #173b83;
+    --azul-hover: #3675d9;
+    --morado: #321064;
+    --blanco: #ffffff;
+    --texto: #172033;
+    --fondo: #f0f2f5;
+    --borde: #52627a;
+    --enfoque: #ffbf47;
+    --exito: #14532d;
+}
+
+/* 2. CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 150px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: var(--texto);
+
+    background-color: var(--fondo);
+    background-image: url("fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* 3. ENCABEZADO */
+
+.encabezado {
+    position: relative;
+
+    width: 100%;
+    min-height: 90px;
+    padding: 10px 5%;
+
+    background-color: #122d61;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* LOGO */
+
+.encabezado .logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.encabezado .logo img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+}
+
+/* MENÚ */
+
+.encabezado .menu {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+.encabezado .menu a {
+    color: var(--blanco);
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.4;
+
+    padding: 10px 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+
+    transition: background-color 0.3s;
+}
+
+.encabezado .menu a:hover {
+    background-color: #1c4f97;
+}
+
+.encabezado .menu a:focus-visible {
+    outline: 3px solid var(--enfoque);
+    outline-offset: 3px;
+}
+
+/* 4. TÍTULOS Y TEXTOS */
+
+h1 {
+    background-color: #1c3f85;
+    color: var(--blanco);
+
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+
+    width: 95%;
+    max-width: 1100px;
+
+    padding: 12px 20px;
+    margin: 5px auto 20px;
+
+    border-radius: 5px;
+}
+
+h2 {
+    color: #173b70;
+    font-size: 26px;
+    margin-top: 35px;
+}
+
+h3 {
+    color: #173b70;
+}
+
+p {
+    color: var(--texto);
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+/* 5. DESCRIPCIONES Y MENSAJES */
+
+.descripcion,
+.mensaje-informativo {
+    background-color: var(--blanco);
+    color: var(--texto);
+
+    padding: 20px;
+    margin: 25px auto;
+
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.descripcion {
+    max-width: 700px;
+    font-weight: bold;
+}
+
+.mensaje-informativo {
+    max-width: 350px;
+}
+
+/* 6. BOTONES GENERALES */
+
+button {
+    background-color: var(--azul-secundario);
+    color: var(--blanco);
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 15px 30px;
+
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s,
+        transform 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background-color: var(--azul-principal);
+    transform: scale(1.05);
+}
+
+button:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+button:disabled {
+    background-color: #e5e7eb;
+    color: #374151;
+
+    border: 2px solid #6b7280;
+
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* 7. FORMULARIO DE INICIO DE SESIÓN */
+
+.login {
+    width: 95%;
+    max-width: 380px;
+
+    margin: 30px auto;
+    padding: 30px;
+
+    background-color: var(--blanco);
+
+    border: 2px solid var(--azul-secundario);
+    border-radius: 18px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+.login h2 {
+    margin-top: 10px;
+}
+
+.login label {
+    display: block;
+    text-align: left;
+
+    margin-top: 15px;
+
+    color: var(--azul-principal);
+    font-weight: bold;
+}
+
+.login input {
+    display: block;
+    width: 100%;
+
+    padding: 14px;
+    margin: 10px 0 18px;
+
+    background-color: var(--blanco);
+    color: #111827;
+
+    border: 2px solid var(--borde);
+    border-radius: 8px;
+
+    font-size: 16px;
+}
+
+.login input:focus {
+    border-color: var(--azul-secundario);
+    outline: 3px solid var(--enfoque);
+    outline-offset: 2px;
+}
+
+#btnAcceder,
+.login button[type="submit"] {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* 8. MENSAJES */
+
+.oculto,
+[hidden] {
+    display: none !important;
+}
+
+#mensaje {
+    color: var(--exito);
+
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+
+    margin-top: 20px;
+    overflow-wrap: break-word;
+
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* 9. PÁGINAS INDEPENDIENTES */
+
+.contenido-pagina {
+    width: 95%;
+    max-width: 800px;
+
+    margin: 40px auto;
+    padding: 30px;
+
+    background-color: var(--blanco);
+
+    border: 2px solid #d1d9e6;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.contenido-pagina ul {
+    text-align: left;
+    line-height: 2;
+    font-size: 18px;
+}
+
+/* 10. FORMULARIO DE CONTACTO */
+
+.contacto-panel {
+    width: 95%;
+    max-width: 700px;
+
+    margin: 50px auto;
+    padding: 40px 35px;
+
+    background-color: var(--blanco);
+
+    border-radius: 18px;
+    border: 2px solid #d1d9e6;
+
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+.contacto-panel h2 {
+    color: var(--azul-principal);
+    font-size: 28px;
+    margin: 0 0 20px;
+}
+
+.contacto-panel > p {
+    max-width: 550px;
+    margin: 0 auto 30px;
+
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--texto);
+}
+
+#formContacto {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 500px;
+
+    margin: 0 auto;
+    gap: 24px;
+}
+
+#formContacto .campo {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    width: 100%;
+    margin: 0;
+
+    text-align: left;
+}
+
+#formContacto .campo label {
+    display: block;
+    width: 100%;
+
+    margin: 0 0 10px;
+
+    color: var(--azul-principal);
+    font-size: 18px;
+    font-weight: bold;
+    text-align: left;
+}
+
+#formContacto .campo input,
+#formContacto .campo textarea {
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+
+    margin: 0;
+    padding: 15px;
+
+    border: 2px solid var(--borde);
+    border-radius: 10px;
+
+    background-color: var(--blanco);
+    color: var(--texto);
+
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+#formContacto .campo textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+#formContacto .btn-enviar {
+    display: block;
+
+    width: 100%;
+    min-height: 60px;
+
+    margin: 5px 0 0;
+    padding: 15px 25px;
+
+    background-color: var(--azul-secundario);
+    color: var(--blanco);
+
+    border-radius: 12px;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#respuesta {
+    margin-top: 25px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    color: var(--exito);
+}
+
+/* 11. FORMULARIO DE REGISTRO */
+
+.contenedor-registro {
+    width: 95%;
+    max-width: 380px;
+
+    margin: 100px auto;
+    padding: 30px;
+
+    background-color: var(--blanco);
+
+    border: 2px solid var(--azul-secundario);
+    border-radius: 18px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.contenedor-registro h2 {
+    text-align: center;
+    color: var(--azul-principal);
+    margin-top: 10px;
+}
+
+.contenedor-registro label {
+    display: block;
+    margin-top: 15px;
+
+    color: var(--azul-principal);
+    font-weight: bold;
+    text-align: left;
+}
+
+.contenedor-registro input {
+    display: block;
+    width: 100%;
+
+    padding: 14px;
+    margin: 10px 0 18px;
+
+    border: 2px solid var(--borde);
+    border-radius: 8px;
+
+    background-color: var(--blanco);
+    color: var(--texto);
+
+    font-size: 16px;
+}
+
+.contenedor-registro input:focus {
+    border-color: var(--azul-secundario);
+    outline: 3px solid var(--enfoque);
+    outline-offset: 2px;
+}
+
+.contenedor-registro button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* 12. ENLACE DE REGISTRO */
+
+.texto-registro {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: var(--texto);
+}
+
+.texto-registro a {
+    color: var(--azul-secundario);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.texto-registro a:hover {
+    text-decoration: underline;
+}
+
+.texto-registro a:focus-visible {
+    outline: 3px solid var(--enfoque);
+    outline-offset: 3px;
+}
+
+/* 13. DISEÑO RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .encabezado {
+        min-height: 125px;
+        padding: 15px 5%;
+
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .encabezado .menu {
+        position: static;
+        left: auto;
+        transform: none;
+
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .encabezado {
+        padding: 10px 3%;
+    }
+
+    .encabezado .logo img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .encabezado .menu {
+        gap: 5px;
+    }
+
+    .encabezado .menu a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    h1 {
+        font-size: 20px;
+        padding: 12px 15px;
+    }
+
+    .contacto-panel {
+        padding: 25px 18px;
+        margin: 25px auto;
+    }
+
+    #formContacto {
+        gap: 20px;
+    }
+
+    .contacto-panel h2 {
+        font-size: 24px;
+    }
+
+    #formContacto .campo label {
+        font-size: 17px;
+    }
+
+    .contenedor-registro {
+        margin: 40px auto;
+        padding: 25px 20px;
+    }
+}

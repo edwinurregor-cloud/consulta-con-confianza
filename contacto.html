@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto - Consulta con Confianza</title>
+
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+   <!-- =========================================
+     ENCABEZADO CONSULTA CON CONFIANZA
+========================================= -->
+
+<header class="encabezado">
+
+    <!-- LOGO -->
+    <a href="index.html" class="logo">
+        <img
+            src="imagenes/logo.png"
+            alt="Logo de Consulta con Confianza"
+        >
+    </a>
+
+    <!-- MENÚ -->
+    <nav class="menu" aria-label="Menú principal">
+
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="guias.html">Guías</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+
+    </nav>
+
+</header>
+
+    <!-- CONTENIDO -->
+    <main>
+
+        <h1>CONTACTO</h1>
+
+        <section class="contenido-pagina contacto-panel">
+
+            <h2>¿Necesitas ayuda tecnológica?</h2>
+
+            <p>
+                Estamos aquí para ayudarte.
+                Completa el siguiente formulario
+                para registrar tu consulta.
+            </p>
+
+            <!-- FORMULARIO -->
+           <form id="formContacto"
+                 action="guardar_contacto.php"
+                 method="POST">
+
+                <div class="campo">
+                    <label for="nombre">Nombre completo</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Escribe tu nombre"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="ejemplo@correo.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="consulta">¿En qué necesitas ayuda?</label>
+                    <textarea
+    id="consulta"
+    name="mensaje"
+    rows="5"
+    maxlength="10000"
+    placeholder="Cuéntanos qué dificultad tienes con la tecnología"
+    required
+></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">
+                    Enviar consulta
+                </button>
+
+            </form>
+
+            <p id="respuesta" role="status" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    
+
+</body>
+</html>

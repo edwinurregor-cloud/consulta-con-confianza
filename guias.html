@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guías Tecnológicas - Consulta con Confianza</title>
+
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guias.css">
+
+    <script src="guias.js" defer></script>
+</head>
+
+<body class="guias">
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <a href="index.html" class="logo">
+            <img
+                src="imagenes/logo.png"
+                alt="Logo de Consulta con Confianza"
+            >
+        </a>
+
+        <nav class="menu" aria-label="Menú principal">
+
+    <a href="index.html" aria-current="page">Inicio</a>
+
+    <a href="servicios.html">Servicios</a>
+
+    <a href="guias.html">Guías</a>
+
+    <a href="nosotros.html">Nosotros</a>
+
+    <a href="contacto.html">Contacto</a>
+
+</nav>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="pagina-guias">
+
+        <h1>GUÍAS TECNOLÓGICAS</h1>
+
+        <p class="introduccion">
+            Aprende a utilizar la tecnología de forma fácil,
+            segura y paso a paso.
+        </p>
+
+        <!-- LISTADO DE GUÍAS -->
+        <section id="listadoGuias" class="panel-guias">
+
+            <h2>Selecciona lo que deseas aprender</h2>
+
+            <div class="lista-lecciones">
+
+                <button type="button" onclick="abrirLeccion(0)">
+                    📱 Usar el móvil
+                </button>
+
+                <button type="button" onclick="abrirLeccion(1)">
+                    💬 Usar WhatsApp
+                </button>
+
+                <button type="button" onclick="abrirLeccion(2)">
+                    📧 Crear un correo
+                </button>
+
+                <button type="button" onclick="abrirLeccion(3)">
+                    🌐 Navegar por Internet
+                </button>
+
+                <button type="button" onclick="abrirLeccion(4)">
+                    🔐 Seguridad digital
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- LECCIÓN SELECCIONADA -->
+        <section id="leccion" class="panel-guias" hidden>
+
+            <h2 id="tituloLeccion"></h2>
+
+            <!-- INDICADOR DE PROGRESO -->
+            <p id="progreso" aria-live="polite"></p>
+
+            <div class="barra-progreso">
+                <div id="avanceProgreso"></div>
+            </div>
+
+            <!-- IMAGEN CON FLECHAS LATERALES -->
+            <div class="contenedor-imagen-flechas">
+
+                <!-- FLECHA IZQUIERDA -->
+                <button
+                    type="button"
+                    id="anterior"
+                    class="flecha-lateral"
+                    aria-label="Paso anterior"
+                    title="Paso anterior"
+                >
+                    ⬅️
+                </button>
+
+                <!-- IMAGEN CENTRAL -->
+                <div class="imagen-leccion">
+
+                    <img
+                        id="imagenPaso"
+                        src=""
+                        alt=""
+                        hidden
+                    >
+
+                    <div
+                        id="iconoPaso"
+                        class="icono-paso"
+                    ></div>
+
+                </div>
+
+                <!-- FLECHA DERECHA -->
+                <button
+                    type="button"
+                    id="siguiente"
+                    class="flecha-lateral"
+                    aria-label="Paso siguiente"
+                    title="Paso siguiente"
+                >
+                    ➡️
+                </button>
+
+            </div>
+
+            <!-- INSTRUCCIONES -->
+            <h3 id="tituloPaso"></h3>
+
+            <p id="descripcionPaso"></p>
+
+            <!-- CONTROLES DE VOZ -->
+            <div class="controles-voz">
+
+                <h3>🔊 Escuchar instrucciones</h3>
+
+                <div class="botones-voz">
+
+                    <button type="button" id="escuchar">
+                        🔊 Escuchar
+                    </button>
+
+                    <button type="button" id="pausar">
+                        ⏸️ Pausar
+                    </button>
+
+                    <button type="button" id="continuar">
+                        ▶️ Continuar
+                    </button>
+
+                    <button type="button" id="detener">
+                        ⏹️ Detener
+                    </button>
+
+                </div>
+
+                <p id="estadoVoz" aria-live="polite"></p>
+
+            </div>
+
+            <!-- VOLVER AL LISTADO -->
+            <button
+                type="button"
+                id="volverGuias"
+                class="boton-volver"
+            >
+                🏠 Volver a las guías
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+
+        <p>
+            © 2026 Consulta con Confianza.
+            Aprende tecnología de forma fácil y segura.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
